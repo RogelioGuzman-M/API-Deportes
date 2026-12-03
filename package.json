@@ -1,0 +1,21 @@
+{
+  "name": "deportes-trust",
+  "version": "1.0.0",
+  "description": "API REST de administracion de deportes, equipos y jugadores con Express, MongoDB y TheSportsDB",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "connect-multiparty": "^2.2.0",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "jwt-simple": "^0.6.0",
+    "mongoose": "^9.11.4"
+  }
+}
